@@ -17,7 +17,7 @@ im assuming this schedule is for this week
 
 ## project ideas
 
-- Etsy/e-commerce site
+- E-commerce site
 
 ## project features
 
