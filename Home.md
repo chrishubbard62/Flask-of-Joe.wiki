@@ -1,8 +1,7 @@
 Welcome to the python-project wiki!
 
 # python group project plan
-## project title: betsy
-### inspired from etsy
+## project title: ???
 
 ## recommended daily planning schedule
 
