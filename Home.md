@@ -40,7 +40,7 @@ Full-stack projects will be evaluated against the following "Minimal Viable Prod
 
 In order for this to be considered complete, you must have the first three criteria completed. In addition to that, you will also need to have four of your features demonstrating the checklist under item 4. After the following section is a list of required features if you decide to clone one of the sites from the list above.
 
-## etsy feature list
+## feature list
 
 cart:
 - create
