@@ -1,12 +1,14 @@
 # User Stories
 ## User Authentication
 ### Sign Up
-- to log in as a new user i would like to click on the sign up button in the navigation bar
-- from there i would like to be redirected to the landing page
+- to log in as a new user I would like to click on the sign up button in the navigation bar
+- from there I would like to be redirected to the landing page
 
 ### login
-- to log in as a new user i would like to click on the login button in the navigation bar
-- from there i would like to be redirected to the landing page
+- to log in as a new user I would like to click on the login button in the navigation bar
+- from there I would like to be redirected to the landing page
+- If I'm not logged in I can still see the coffee but cannot add to cart, favorites, or leave a review
+- Until I log in
 
 ### demo user
 - in the sign up and login modal i would like to have an extra button to sign in as a demo user
@@ -33,6 +35,39 @@
 - As a user
 - I want to access specific details and features of individual products
 - So that I can get comprehensive information about each product's attributes.
+
+## Reviews
+### See Reviews
+- As a user
+- I want to see all reviews of a given product
+- So that I can get a better idea of the coffee I want to buy
+
+### Make Reviews
+- As a user
+- I can add a review to a coffee product 
+- to share my experience of the coffee
+
+### Delete Reviews
+- As a user
+- I would like to have the option to remove the review I made
+- If I change my mind
+
+## Favorites
+### Make a Favorites Page
+- As a user
+- I would like to be able to add items to my favorites page
+- in order to save a list of my favorite products
+
+### See My Favorites
+- As a user
+- I would like to see my favorite items in one spot
+- to consolidate all my favorite items together
+
+### Delete Favorites
+- As a user
+- I would like to be able to remove items from my favorites page
+- In order to change what items are on my favorites page
+
 
 ## Bonus Features
 
