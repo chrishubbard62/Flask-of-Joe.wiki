@@ -1,7 +1,7 @@
 Welcome to the python-project wiki!
 
 # python group project plan
-## project title: ???
+## project title: Flask of Joe
 
 ## recommended daily planning schedule
 
@@ -43,32 +43,30 @@ In order for this to be considered complete, you must have the first three crite
 ## feature list
 
 cart:
-- create
-- read
-- update
-- delete
+- a new instance of a cart is created upon a new user created
+- read/ see the users instance of the cart
+- add products from the cart and change the quantity of the cart
+- delete/ remove products if you change your mind, or on a purchase clear your cart 
 
 products:
-- create
-- read
-- update
-- delete
+- make new products and put them up for sale
+- see products that you've made or that others have up for sale
+- update your product listing 
+- delete your products
 
 reviews: (not full crud)
-- create
-- read
-- update
-- delete
+- create a new review on a product you've have
+- see reviews that others have made
+- delete a review that you've made on a product
 
 favorites: (not full crud)
-- create
-- read
-- update
-- delete
+- start a new group with your hand picked favorites
+- see that list in a new page
+- remove an item from your list
 
 ### extra
 
-aws:
+AWS:
 - host images of products
 
 search:
@@ -79,3 +77,4 @@ search:
   - categories drop down menu
   - user profile access
   - cart
+- light brown background to match coffee theme?
