@@ -1,4 +1,4 @@
-Welcome to the python-project wiki!
+Welcome to the Flask of Joe wiki!
 
 # python group project plan
 ## project title: Flask of Joe
@@ -48,7 +48,7 @@ cart:
 - add products from the cart and change the quantity of the cart
 - delete/ remove products if you change your mind, or on a purchase clear your cart 
 
-products:
+coffee:
 - make new products and put them up for sale
 - see products that you've made or that others have up for sale
 - update your product listing 
